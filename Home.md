@@ -1,1 +1,1 @@
-#*Welcome* to the **Shadow_Ethix_PrivacyPolicy** wiki!
+# *Welcome* to the **Shadow_Ethix_PrivacyPolicy** wiki!
